@@ -1,4 +1,10 @@
 # Changelog
+## [0.1.2] - 2026-12-23
+
+### Dependencies
+
+- Update ghcr.io/kareadita/kavita docker tag to v0.9.2.0 (#21)
+
 ## [0.1.1] - 2026-10-01
 
 ### Bug Fixes

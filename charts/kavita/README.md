@@ -1,6 +1,6 @@
 # kavita
 
-![Version: 0.1.1](https://img.shields.io/badge/Version-0.1.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.9.0.2](https://img.shields.io/badge/AppVersion-0.9.0.2-informational?style=flat-square)
+![Version: 0.1.2](https://img.shields.io/badge/Version-0.1.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.9.2.0](https://img.shields.io/badge/AppVersion-0.9.2.0-informational?style=flat-square)
 
 Kavita reading server
 
@@ -32,7 +32,7 @@ Kavita reading server
 | fullnameOverride | string | `""` | Override the full generated resource name. |
 | image.pullPolicy | string | `"IfNotPresent"` | Kubernetes image pull policy. |
 | image.repository | string | `"ghcr.io/kareadita/kavita"` | Kavita image repository. |
-| image.tag | string | `"0.9.0.2@sha256:880a8feff0833e860575f8e08788e4b4f59f8659afd17206566aae88a525130d"` | Kavita image tag. |
+| image.tag | string | `"0.9.2.0@sha256:699638256eaf484bb634deb9a68dbf93b9aeb77562bfe2f90c9b57dbdfff2571"` | Kavita image tag. |
 | imagePullSecrets | list | `[]` | Image pull secrets for private registries. |
 | ingress.annotations | object | `{}` | Ingress annotations. |
 | ingress.className | string | `""` | Ingress class name. If empty, the cluster default is used. |
